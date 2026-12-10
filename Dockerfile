@@ -5,7 +5,7 @@ FROM usabilitydynamics/udx-worker:0.64.0
 LABEL version="0.32.0"
 
 # Set build arguments for Node.js, npm, and application port
-ARG NODE_VERSION=24.23.0
+ARG NODE_VERSION=24.24.0
 ARG NPM_VERSION=12.2.3
 ARG APP_PORT=8080
 
